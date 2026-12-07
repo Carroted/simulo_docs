@@ -172,6 +172,11 @@ const config: Config = {
           label: 'Docs Source',
           position: 'right',
         },
+        {
+          href: 'https://simulo.org/',
+          label: 'Simulo Website',
+          position: 'right',
+        },
       ],
     },
     footer: {
@@ -200,10 +205,10 @@ const config: Config = {
           ],
         },
         {
-          title: 'More',
+          title: 'Simulo Website',
           items: [
             {
-              label: 'Simulo??',
+              label: 'Simulo Website',
               href: 'https://simulo.org/',
             },
           ],
